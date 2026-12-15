@@ -1,0 +1,80 @@
+/* style.css — a night-pass terminal: slate rock, lamplight amber,
+   ice cyan, blood red. Large type so every panel survives shrinking. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #10141c; color: #e8e2d0;
+  font-family: "DejaVu Sans Mono", ui-monospace, Menlo, Consolas, monospace;
+  overflow: hidden;
+}
+header {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 7px 16px 5px; border-bottom: 2px solid #3a4356;
+}
+.title { font-size: 24px; font-weight: 700; letter-spacing: 1px; color: #f2c14e; }
+.title small { font-size: 13px; color: #aeb8cc; font-weight: 400; }
+.seed { font-size: 15px; color: #9fd8e8; white-space: nowrap; }
+.seed b { color: #fff; }
+main { display: flex; gap: 12px; padding: 8px 16px; }
+.left { width: 648px; flex: none; }
+.right { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 7px; }
+.strip { font-size: 15.5px; margin-bottom: 5px; color: #aeb8cc; }
+.reg { padding: 2px 7px; border: 1px solid #3a4356; border-radius: 4px; color: #e8e2d0; }
+.reg.here { background: #f2c14e; color: #14100a; font-weight: 700; }
+.reg.changed { border-color: #e0655a; color: #ffb3ab; }
+.link { color: #55617a; }
+.stripnote { font-size: 13px; }
+.map {
+  margin: 0; padding: 10px 14px; background: #161c28; border: 2px solid #3a4356;
+  border-radius: 8px; font-size: 23px; line-height: 1.12; letter-spacing: 5.5px;
+}
+.map .you { color: #ffd23e; font-weight: 700; background: #4a3a10; }
+.map .foe { color: #ff6b5e; font-weight: 700; }
+.map .quest { color: #ffe66d; font-weight: 700; }
+.map .clue { color: #7ee2a8; font-weight: 700; }
+.map .gate { color: #9fd8e8; font-weight: 700; }
+.map .hazard { color: #6fc3df; }
+.map .rock { color: #5b6a85; }
+.map .peak { color: #cfd8ea; }
+.map .pine { color: #4f9d69; }
+.map .gear { color: #f2a65a; font-weight: 700; }
+.map .trail { color: #8d97ad; }
+.legend { font-size: 12.5px; color: #aeb8cc; padding: 6px 2px; }
+.enc { background: #1d1626; border: 2px solid #8a5aa8; border-radius: 8px; padding: 7px 12px; }
+.enc.calm { border-color: #3a4356; background: #161c28; }
+.enc h3 { margin: 0 0 3px; font-size: 16.5px; color: #d9b3ff; }
+.enc.calm h3 { color: #aeb8cc; }
+.enc p { margin: 2px 0; font-size: 13.5px; }
+.intent { color: #ffb3ab; font-size: 15px !important; }
+.opt { display: flex; gap: 8px; font-size: 14.5px; padding: 1.8px 0; border-top: 1px dashed #3a2f4a; }
+.opt kbd { flex: none; width: 62px; color: #ffd23e; font-family: inherit; }
+.opt b { flex: none; width: 178px; color: #fff; }
+.opt span { color: #cfd8ea; }
+.opt.off { opacity: 0.45; }
+.hint { color: #aeb8cc; font-size: 13.5px !important; }
+.panel { background: #161c28; border: 1.5px solid #3a4356; border-radius: 8px; padding: 7px 12px; font-size: 14px; }
+.panel h3 { margin: 0 0 4px; font-size: 15.5px; color: #f2c14e; }
+.panel p { margin: 4px 0; line-height: 1.35; }
+.clue { color: #b9f0cd; }
+.vitals { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 15px; }
+.vitals b { color: #ffd23e; }
+.slot { padding: 2px 0; border-top: 1px dashed #2c3548; font-size: 15px; }
+.slot small { display: block; color: #aeb8cc; font-size: 11.5px; margin-left: 34px; }
+.slot.empty { color: #66738c; }
+.slot b { color: #f2a65a; }
+.changes { background: #26161a; border: 2px solid #e0655a; border-radius: 8px; padding: 7px 12px; font-size: 13px; }
+.changes h3 { margin: 0 0 4px; color: #ffb3ab; font-size: 16.5px; }
+.changes ul { margin: 0; padding-left: 18px; }
+.log { font-size: 12.5px; color: #cfd8ea; }
+.log div { padding: 1.5px 0; border-top: 1px dashed #2c3548; }
+.keys { font-size: 12.5px; color: #9fd8e8; }
+.credits { font-size: 12.5px; color: #8d97ad; line-height: 1.4; }
+.end {
+  position: fixed; inset: 90px 240px auto; background: #1a1016; z-index: 5;
+  border: 3px solid #e0655a; border-radius: 12px; padding: 22px 30px;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.7); font-size: 17px;
+}
+.end h2 { margin: 0 0 8px; color: #ff8a7a; font-size: 30px; }
+.end table { border-collapse: collapse; margin: 10px 0; }
+.end td { padding: 3px 18px 3px 0; border-top: 1px dashed #4a2f3a; }
+.end td:first-child { color: #aeb8cc; }
+kbd { color: #ffd23e; }
